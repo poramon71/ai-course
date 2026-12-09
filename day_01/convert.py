@@ -1,4 +1,4 @@
 print (" - Convert feets to meters")
-hight = int(input("Hight in feet:"))
-convert = hight * 0.3048
+hight = int(input("Height in feet:"))
+convert = height * 0.3048
 print(f"Results: {convert:.0f} m")
